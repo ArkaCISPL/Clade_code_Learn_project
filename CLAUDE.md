@@ -29,10 +29,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **Frontend:**
 - `templates/` - HTML templates using Jinja2 templating
-  - `base.html` - Base template with common structure
+  - `base.html` - Base template with common structure (includes footer with Terms and Conditions and Privacy Policy links)
   - `landing.html` - Home/Landing page
   - `register.html` - User registration page
   - `login.html` - User login page
+  - `terms.html` - Terms and Conditions page
 - `static/` - Static assets
   - `css/style.css` - Stylesheets
   - `js/main.js` - Client-side JavaScript
