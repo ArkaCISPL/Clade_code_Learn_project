@@ -14,6 +14,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Start development server: `python app.py`
 - Application will be available at http://localhost:5001
 - Debug mode is enabled by default
+- Guide for new setups: See `RUN_GUIDE.md`
 
 **Testing:**
 - Run tests: `pytest`
